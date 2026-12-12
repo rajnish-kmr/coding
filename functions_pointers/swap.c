@@ -1,4 +1,4 @@
-// Swap two Numbers
+// Swap two Numbers using pass by reference
 #include <stdio.h>
 void swap(int *x, int* y){
     int temp;
